@@ -1,189 +1,128 @@
-```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>NurseryGrow — Privacy Policy</title>
-<meta name="description" content="Privacy Policy for the NurseryGrow mobile application, operated by Grow Indigo Private Limited.">
+<title>NurseryGrow &mdash; Privacy Policy</title>
+<meta name="description" content="Privacy Policy for the NurseryGrow mobile application, operated by Seven Star Fruits Private Limited.">
 <style>
-  :root {
-    --primary: #0f172a;
-    --ink: #334155;
-    --muted: #64748b;
-    --line: #e2e8f0;
-    --bg: #f8fafc;
-    --surface: #ffffff;
-    --link: #2563eb;
+  :root{
+    --ink:#1a1d21;
+    --muted:#5b636d;
+    --accent:#24313d;      /* dark slate */
+    --accent-soft:#3a4a58;
+    --line:#e4e7ea;
+    --bg:#f6f7f8;
+    --surface:#ffffff;
+    --contact-bg:#f4f5f6;
   }
-  
-  * {
-    box-sizing: border-box;
+  *{box-sizing:border-box;}
+  html{-webkit-text-size-adjust:100%;}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.65;
+    font-size:16px;
   }
-  
-  html {
-    -webkit-text-size-adjust: 100%;
+  .header{
+    background:var(--accent);
+    color:#ffffff;
+    padding:44px 20px 36px;
+    text-align:center;
+    border-bottom:3px solid #1a242d;
   }
-  
-  body {
-    margin: 0;
-    background: var(--bg);
-    color: var(--ink);
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-    line-height: 1.7;
-    font-size: 16px;
-    -webkit-font-smoothing: antialiased;
-    -moz-osx-font-smoothing: grayscale;
+  .brand{
+    font-family:Georgia,"Times New Roman",serif;
+    font-size:28px;
+    font-weight:700;
+    letter-spacing:.2px;
   }
-  
-  .wrap {
-    max-width: 800px;
-    margin: 48px auto;
-    padding: 0 20px 64px;
+  .brand-sub{
+    margin-top:6px;
+    font-size:12.5px;
+    letter-spacing:1.4px;
+    text-transform:uppercase;
+    color:#b9c2cb;
   }
-  
-  .card {
-    background: var(--surface);
-    border: 1px solid var(--line);
-    border-radius: 8px;
-    padding: 48px clamp(24px, 5vw, 56px);
-    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -2px rgba(0, 0, 0, 0.02);
+  .header h1{
+    font-family:Georgia,"Times New Roman",serif;
+    margin:22px 0 4px;
+    font-size:23px;
+    font-weight:700;
   }
-  
-  .doc-header {
-    margin-bottom: 40px;
+  .header .eff{
+    margin:0;
+    font-size:13.5px;
+    color:#c3cbd3;
   }
-
-  .app-name {
-    font-size: 14px;
-    font-weight: 600;
-    text-transform: uppercase;
-    letter-spacing: 0.05em;
-    color: var(--muted);
-    margin: 0 0 12px 0;
+  .wrap{
+    max-width:820px;
+    margin:-18px auto 0;
+    padding:0 16px 64px;
   }
-  
-  .doc-header h1 {
-    margin: 0 0 12px 0;
-    font-size: 32px;
-    font-weight: 800;
-    color: var(--primary);
-    letter-spacing: -0.02em;
-    line-height: 1.2;
+  .card{
+    background:var(--surface);
+    border:1px solid var(--line);
+    border-radius:8px;
+    padding:32px clamp(20px,4vw,44px);
+    box-shadow:0 1px 3px rgba(16,24,32,.05);
   }
-  
-  .doc-header .eff {
-    margin: 0;
-    font-size: 14px;
-    color: var(--muted);
+  .card > p:first-child{margin-top:0;}
+  h2{
+    font-size:18px;
+    font-weight:700;
+    margin:34px 0 10px;
+    padding-bottom:8px;
+    border-bottom:1px solid var(--line);
+    color:var(--accent);
   }
-
-  hr {
-    border: 0;
-    height: 1px;
-    background: var(--line);
-    margin: 40px 0;
+  h2:first-of-type{margin-top:6px;}
+  h3{font-size:15.5px;font-weight:700;margin:22px 0 6px;color:var(--accent-soft);}
+  p{margin:12px 0;}
+  ul{margin:12px 0;padding-left:22px;}
+  li{margin:7px 0;}
+  a{color:var(--accent);}
+  strong{color:var(--ink);}
+  .intro{color:var(--muted);}
+  .contact{
+    background:var(--contact-bg);
+    border:1px solid var(--line);
+    border-left:3px solid var(--accent);
+    border-radius:6px;
+    padding:18px 22px;
+    margin-top:16px;
   }
-  
-  h2 {
-    font-size: 20px;
-    font-weight: 700;
-    margin: 48px 0 16px;
-    color: var(--primary);
-    letter-spacing: -0.01em;
+  .contact p{margin:6px 0;}
+  .footer{
+    text-align:center;
+    color:var(--muted);
+    font-size:12.5px;
+    padding:26px 16px 8px;
   }
-  
-  h2:first-of-type {
-    margin-top: 0;
-  }
-  
-  h3 {
-    font-size: 16px;
-    font-weight: 600;
-    margin: 28px 0 12px;
-    color: var(--primary);
-  }
-  
-  p {
-    margin: 16px 0;
-  }
-  
-  ul {
-    margin: 16px 0;
-    padding-left: 24px;
-  }
-  
-  li {
-    margin: 8px 0;
-  }
-  
-  a {
-    color: var(--link);
-    text-decoration: none;
-  }
-
-  a:hover {
-    text-decoration: underline;
-  }
-  
-  strong {
-    color: var(--primary);
-    font-weight: 600;
-  }
-  
-  .intro {
-    font-size: 17px;
-    color: var(--ink);
-  }
-  
-  .contact {
-    background: var(--bg);
-    border: 1px solid var(--line);
-    border-radius: 8px;
-    padding: 24px;
-    margin-top: 24px;
-  }
-  
-  .contact p {
-    margin: 8px 0;
-  }
-  
-  .footer {
-    text-align: center;
-    color: var(--muted);
-    font-size: 14px;
-    margin-top: 32px;
-  }
-  
-  @media (max-width: 600px) {
-    .wrap {
-      margin: 24px auto;
-    }
-    .doc-header h1 {
-      font-size: 26px;
-    }
-    .card {
-      padding: 32px 20px;
-    }
+  @media (max-width:520px){
+    body{font-size:15px;}
+    .header h1{font-size:20px;}
+    .brand{font-size:24px;}
   }
 </style>
 </head>
 <body>
+  <header class="header">
+    <div class="brand">NurseryGrow</div>
+    <div class="brand-sub">Seven Star Fruits Private Limited</div>
+    <h1>Privacy Policy</h1>
+    <p class="eff">Last updated: 27 July 2026</p>
+  </header>
+
   <main class="wrap">
     <div class="card">
-      <div class="doc-header">
-        <p class="app-name">NurseryGrow App</p>
-        <h1>Privacy Policy</h1>
-        <p class="eff">Last updated: 27 July 2026</p>
-      </div>
-
-      <hr>
-
       <p class="intro">
-        This Privacy Policy explains how <strong>Grow Indigo Private Limited</strong> ("we", "us",
-        or "our") collects, uses, stores, and protects your information when you use the
-        <strong>NurseryGrow</strong> mobile application (the "App"). NurseryGrow is a tool used by
-        nursery and farm staff to record irrigation and crop data and to capture plant videos for
+        This Privacy Policy explains how <strong>Seven Star Fruits Private Limited</strong>
+        ("we", "us", or "our") collects, uses, stores, and protects your information when you use
+        the <strong>NurseryGrow</strong> mobile application (the "App"). NurseryGrow is a tool used
+        by nursery and farm staff to record irrigation and crop data and to capture plant videos for
         agronomy monitoring. By creating an account and using the App, you agree to the practices
         described in this policy.
       </p>
@@ -200,11 +139,11 @@
 
       <h3>b. Device permissions we request</h3>
       <ul>
-        <li><strong>Camera</strong> — to record videos of plant rows within the App.</li>
-        <li><strong>Microphone</strong> — to let you speak irrigation readings and to record video with sound.</li>
-        <li><strong>Photo / media library</strong> — to let you upload previously recorded plant-row videos.</li>
-        <li><strong>Speech recognition</strong> — to convert your spoken readings into values. Speech is processed <strong>on your device</strong>; audio is not sent to us for this purpose.</li>
-        <li><strong>Notifications</strong> — to send daily reminders to log readings.</li>
+        <li><strong>Camera</strong> &mdash; to record videos of plant rows within the App.</li>
+        <li><strong>Microphone</strong> &mdash; to let you speak irrigation readings and to record video with sound.</li>
+        <li><strong>Photo / media library</strong> &mdash; to let you upload previously recorded plant-row videos.</li>
+        <li><strong>Speech recognition</strong> &mdash; to convert your spoken readings into values. Speech is processed <strong>on your device</strong>; audio is not sent to us for this purpose.</li>
+        <li><strong>Notifications</strong> &mdash; to send daily reminders to log readings.</li>
       </ul>
       <p>You can grant or revoke these permissions at any time in your device settings. Some features will not work if a required permission is denied.</p>
 
@@ -224,14 +163,15 @@
       <h2>3. How Your Information Is Stored and Shared</h2>
       <p>Your data is stored securely with trusted technology providers that process it on our behalf:</p>
       <ul>
-        <li><strong>Supabase</strong> — hosts our application database and authentication. Data is stored on Amazon Web Services infrastructure located in the Mumbai (India) region.</li>
-        <li><strong>Microsoft</strong> — plant videos are stored in Microsoft OneDrive, and transactional emails are sent through Microsoft 365, under our organization's account.</li>
+        <li><strong>Supabase</strong> &mdash; hosts our application database and authentication. Data is stored on Amazon Web Services infrastructure located in the Mumbai (India) region.</li>
+        <li><strong>Microsoft</strong> &mdash; plant videos are stored in Microsoft OneDrive, and transactional emails are sent through Microsoft 365, under our organization's account.</li>
       </ul>
       <p>
-        We <strong>do not sell</strong> your personal information. We share it only with the service
-        providers named above as needed to operate the App, and with authorized personnel within
-        your organization who reasonably need it to provide the service. Such providers are bound by
-        their own confidentiality and data-protection obligations.
+        We <strong>do not sell</strong> your personal information. We disclose it only to the service
+        providers named above as needed to operate the App, and to authorized personnel within your
+        organization who reasonably need it to provide the service. Any third party with whom
+        information is shared is required to maintain the same level of data protection and
+        confidentiality.
       </p>
 
       <h2>4. Data Security</h2>
@@ -245,10 +185,11 @@
 
       <h2>5. Data Retention</h2>
       <p>
-        We retain your account and operational data for as long as your account is active or as
-        needed to maintain the farm's records and provide the service. You may request deletion of
-        your account and associated personal data by contacting us (see Section 8); we will honour
-        such requests subject to any legitimate operational or legal requirements.
+        We retain your account and operational data only for as long as it is necessary for the
+        purposes described in this policy or to maintain the farm's records. When information is no
+        longer required, it is destroyed or anonymized. You may request deletion of your account and
+        associated personal data by contacting us (see Section 10), subject to any records we are
+        required to retain for legal, regulatory, or legitimate operational purposes.
       </p>
 
       <h2>6. Your Rights and Choices</h2>
@@ -265,29 +206,35 @@
         provided us information, please contact us and we will delete it.
       </p>
 
-      <h2>8. Grievances and Contact</h2>
+      <h2>8. Governing Law</h2>
       <p>
-        If you have questions about this policy, or wish to access, correct, or delete your
-        information, please contact:
+        This Privacy Policy is governed by and construed in accordance with the laws of India,
+        including the Information Technology Act, 2000 and the Information Technology (Reasonable
+        Security Practices and Procedures and Sensitive Personal Data or Information) Rules, 2011.
       </p>
-      <div class="contact">
-        <p><strong>Grow Indigo Private Limited</strong></p>
-        <p>Gut No. 355, Jalna &ndash; Aurangabad Road, Post Box no. 76, Dawalwadi, Jalna-431203</p>
-        <p>Email: <a href="mailto:info@growindigo.co.in">info@growindigo.co.in</a></p>
-        <p>Phone: 02482-262471 to 262475 / 394700</p>
-      </div>
 
       <h2>9. Changes to This Policy</h2>
       <p>
         We may update this Privacy Policy from time to time. When we do, we will revise the
-        "Last updated" date at the top of this document. Your continued use of the App after any change
+        "Last updated" date at the top of this page. Your continued use of the App after any change
         constitutes acceptance of the updated policy.
       </p>
+
+      <h2>10. Grievances and Contact</h2>
+      <p>
+        If you have questions about this policy, or wish to access, correct, or delete your
+        information, please contact us:
+      </p>
+      <div class="contact">
+        <p><strong>Seven Star Fruits Private Limited</strong></p>
+        <p>19, Raj Mahal, 4th Floor, 84 Veer Nariman Road,<br>Mumbai - 400020, Maharashtra, India</p>
+        <p>Email: <a href="mailto:nursery.support@sevenstar.in">nursery.support@sevenstar.in</a></p>
+        <p>Phone: +91-22-40287607 / 40287600</p>
+      </div>
+
     </div>
 
-    <p class="footer">© 2026 Grow Indigo Private Limited. NurseryGrow. All rights reserved.</p>
+    <p class="footer">&copy; 2026 Seven Star Fruits Private Limited &middot; NurseryGrow. All rights reserved.</p>
   </main>
 </body>
 </html>
-
-```
